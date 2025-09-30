@@ -1,0 +1,46 @@
+{
+  "info": {
+    "name": "CRM Kanban Alignment Task",
+    "_postman_id": "b2d5f4e2-1234-5678-9101-abcdef123456",
+    "description": "Postman collection for testing the NestJS Firestore alignment task",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Get Leads by Stage",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/leads/board/:tenantId/:stageId",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "3000",
+          "path": ["leads", "board", ":tenantId", ":stageId"],
+          "variable": [
+            { "key": "tenantId", "value": "tenant_1" },
+            { "key": "stageId", "value": "new" }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Get Lead by ID",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/leads/:tenantId/:leadId",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "3000",
+          "path": ["leads", ":tenantId", ":leadId"],
+          "variable": [
+            { "key": "tenantId", "value": "tenant_1" },
+            { "key": "leadId", "value": "lead_1" }
+          ]
+        }
+      }
+    }
+  ]
+}
